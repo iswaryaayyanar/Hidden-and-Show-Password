@@ -1,0 +1,32 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: rgb(81, 107, 122);
+}
+.input-box{
+    background-color: white;
+    border:none;
+    width:80%;
+    max-width: 500px;
+    margin:300px auto;
+    display:flex;
+    align-items: center;
+    border-radius: 5px;
+}
+.input-box input{
+ width:90%;
+ margin:0 10px;
+ padding:4px;
+ font-size: 22px;
+ border:none;
+ outline:none;
+}
+
+.input-box #image{
+    width:60px;
+    margin-right: 10px;
+}
